@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/team.html", "destination": "/about.html" },
+    { "source": "/vision.html", "destination": "/about.html" },
+    { "source": "/partners.html", "destination": "/index.html" },
+    { "source": "/resources.html", "destination": "/research.html" }
+  ]
+}
