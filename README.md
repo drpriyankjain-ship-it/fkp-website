@@ -1,20 +1,37 @@
-FKP website: handoff notes
+# FKP website
 
-What's in the zip: a static site (5 HTML pages, an assets folder, vercel.json). No build step. index.html is the home page.
+Source for https://www.frontlineknowledgeproject.org. A static site: HTML pages, an `assets` folder and `vercel.json`. No build step.
 
-To publish
+**This repo is the master copy.** The old design mockup is not kept in sync.
 
-Save a copy of the current site (or note the current deployment) so you can roll back.
-Put the unzipped contents at the root of the project that serves www.frontlineknowledgeproject.org. That site is currently served by Vercel. If it deploys from a Git repository, replace the old files there and push.
-Check the preview deployment before promoting it to production.
+## How a change goes live
 
-Check after publishing
+1. Pull the latest `main`.
+2. Make your change on a new branch and push it. Vercel builds a preview.
+3. Check the preview, then merge into `main`.
+4. Vercel builds `main` but does **not** move the live domain.
+5. In Vercel, open `fkp-website-preview` → **Deployments**, open the new build and check it at its own link.
+6. To publish, choose **… → Promote** on that build.
+7. Check the live site. Also confirm that **Settings → Environments → Production → Branch Tracking → Auto-assign Custom Production Domains** is still off.
 
-All pages and tabs load, on desktop and phone.
-The Donate button and the Zeffy progress bar work.
-Old links (team, vision, partners, resources) redirect. These redirects work on Vercel only.
-The new donate.html and research.html replace the current pages of the same name. Compare first so nothing needed is lost.
+Promoting publishes everything on `main` up to that build, so check all pending changes, not only your own.
 
-Differences from the preview: the "noindex" tag is removed, so search engines can list the site.
+Some `vercel.app` links can show a version before it is promoted. Don't put unapproved content on any branch.
 
-Keep: the small map credit on the Research page (required by its CC BY 4.0 license).
+## Who can deploy
+
+The repo is private and the Vercel team is on the free Hobby plan, so only commits by the Vercel team owner are built. Collaborators' changes need the owner to commit them, or a Pro plan.
+
+## Undoing a release
+
+Use **Instant Rollback** in Vercel to return to the previous live version. Then recheck the auto-assign setting.
+
+## Domain
+
+Registered at Squarespace; DNS records point to Vercel. Keep the two `_vercel` TXT records. Leave the email (MX, SPF, DKIM) records alone.
+
+## Before you publish
+
+- Test the Donate button and progress bar.
+- Keep the map credit on the Research page (required by its CC BY 4.0 license).
+- Get consent for new testimonials and permission for new photos.
