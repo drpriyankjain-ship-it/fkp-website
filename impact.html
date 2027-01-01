@@ -21,6 +21,8 @@ nav a.nav-link{padding:0 18px;min-height:48px;display:inline-flex;align-items:ce
 nav a.nav-link:hover,nav a.nav-link:focus-visible{background:#D6246E;color:#ffffff}
 </style>
 <style>*{box-sizing:border-box}@media (max-width:600px){h1{font-size:32px!important}}</style>
+<style>.t-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))}.t-grid figure>:first-child{width:100%!important;max-width:192px;height:auto!important;aspect-ratio:4/5}
+@media (max-width:800px){.t-sec{padding:32px 4%!important}.t-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px!important}.t-grid figure{padding:12px!important;overflow-wrap:anywhere}.t-grid figcaption div:first-child{font-size:15px!important}.t-grid figcaption div+div{font-size:12px!important}.t-grid blockquote{font-size:13px!important;line-height:1.5!important}}</style>
 </head>
 <body>
 <div style="font-family: Inter, sans-serif; color: #144369; background: #ffffff; line-height: 1.55">
@@ -42,12 +44,8 @@ nav a.nav-link:hover,nav a.nav-link:focus-visible{background:#D6246E;color:#ffff
 </div>
 
 <div data-panel="testimonials">
-<section style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start; padding: 88px 6%; background: #FAFAFA">
-  <div style="flex: 0 0 140px; font-family: Montserrat, sans-serif">
-    <div style="color: #5A6472; font-weight: 600; font-size: 12px; letter-spacing: 0.12em">TESTIMONIALS</div>
-  </div>
-  <div class="t-col" style="flex: 1 1 320px; max-width: 870px; min-width: 0">
-    <h2 style="margin: 0 0 32px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.2">Featured testimonials from nurses at the frontline</h2>
+<section class="t-sec" style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start; padding: 88px 6%; background: #FAFAFA">
+  <div class="t-col" style="flex: 1 1 320px; max-width: 1200px; min-width: 0; margin: 0 auto">
     <div class="t-grid" style="display: flex; flex-wrap: wrap; gap: 18px">
       <figure style="flex: 1 1 300px; min-width: 0; margin: 0; background: #ffffff; border: 1px solid #E1E4EA; border-radius: 10px; padding: 24px">
         <img src="assets/t-dhanwantri.jpg" alt="Nurse Dhanwantri" style="display: block; width: 192px; height: 240px; object-fit: cover">
