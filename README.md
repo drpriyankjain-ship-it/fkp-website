@@ -33,5 +33,5 @@ Registered at Squarespace; DNS records point to Vercel. Keep the two `_vercel` T
 ## Before you publish
 
 - Test the Donate button and progress bar.
-- Keep the map credit on the Research page (required by its CC BY 4.0 license).
+- Keep the map credit on the About page, under "Where" (required by its CC BY 4.0 license).
 - Get consent for new testimonials and permission for new photos.
